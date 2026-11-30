@@ -48,7 +48,7 @@ services:
       - /app/node_modules
 
   prometheus:
-    image: prom/prometheus:latest
+    image: prom/prometheus:v3.16.0
     container_name: inventory-prometheus
     ports:
       - "9090:9090"
