@@ -12,7 +12,7 @@ COPY . .
 RUN npm run build
 
 # Production stage - explicitly use unprivileged image
-FROM nginxinc/nginx-unprivileged:1.25-alpine
+FROM nginxinc/nginx-unprivileged:1.30-alpine
 
 COPY --from=builder /app/dist /usr/share/nginx/html
 
