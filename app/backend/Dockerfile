@@ -1,5 +1,5 @@
 # Build stage
-FROM python:3.11.8-slim-bookworm AS builder
+FROM python:3.11.18-slim-bookworm AS builder
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -19,7 +19,7 @@ RUN --mount=type=cache,target=/root/.cache/pip \
     pip wheel --no-deps --wheel-dir /app/wheels -r requirements.txt
 
 # Final stage
-FROM python:3.11.8-slim-bookworm
+FROM python:3.11.18-slim-bookworm
 
 WORKDIR /app
 
