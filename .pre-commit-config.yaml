@@ -3,7 +3,6 @@ repos:
     rev: v1.4.0
     hooks:
     -   id: detect-secrets
-        args: ['--baseline', '.secrets.baseline']
         exclude: package\.json
 -   repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.4.0
